@@ -17,6 +17,7 @@ http://git.oschina.net/oschina/iphone-app
 纪春伟  15:10:15
 https://github.com/facebook/pop
 facebook出品的paper，动画库
+
 纪春伟  15:11:03
 https://github.com/jverkoey/nimbus
 nimbus是因为Facebook的Three20开源库。可惜Three20库已死，主要作者跳出来，写了nimbus。
@@ -41,7 +42,7 @@ https://github.com/lyimin/beautifulApp
 https://github.com/mutualmobile/MMDrawerController
 这个是 写的比较好的“侧滑菜单”“抽屉”模版MMDrawerController
 纪春伟  15:39:09
-``
+`
 platform :ios, '7.0'
 pod 'AFNetworking'
 pod 'SDWebImage'
@@ -53,7 +54,7 @@ pod 'TTTAttributedLabel', '~> 1.9.5'
 pod 'GPUImage', '~> 0.1.4'
 pod 'DBCamera', '~> 2.3.1'
 pod 'RETableViewManager', '~> 1.5.10'
-``
+`
 纪春伟  15:39:31
 常用的podfile
 
