@@ -41,6 +41,7 @@ https://github.com/lyimin/beautifulApp
 https://github.com/mutualmobile/MMDrawerController
 这个是 写的比较好的“侧滑菜单”“抽屉”模版MMDrawerController
 纪春伟  15:39:09
+``
 platform :ios, '7.0'
 pod 'AFNetworking'
 pod 'SDWebImage'
@@ -52,6 +53,7 @@ pod 'TTTAttributedLabel', '~> 1.9.5'
 pod 'GPUImage', '~> 0.1.4'
 pod 'DBCamera', '~> 2.3.1'
 pod 'RETableViewManager', '~> 1.5.10'
+``
 纪春伟  15:39:31
 常用的podfile
 
